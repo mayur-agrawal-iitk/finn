@@ -70,5 +70,50 @@
 "url": "https://nsearchives.nseindia.com/content/debt/WDM/HDFCBANK2_02122026150755_SE_Intimation_Reg_30_57_2_22-23_021226.pdf",
 "dt": "2026-12-02T15:08:15+05:30",
 "source": "NSE live feed"
+},
+"https://nsearchives.nseindia.com/corporate/DMART_03122026174506_ASLInitmationStoreOpening03122026.pdf": {
+"symbol": "DMART",
+"title": "Updates",
+"subject": "Updates",
+"summary_src": "Avenue Supermarts Limited has informed the Exchange regarding 'Store Opening Intimation'.",
+"url": "https://nsearchives.nseindia.com/corporate/DMART_03122026174506_ASLInitmationStoreOpening03122026.pdf",
+"dt": "2026-12-03T17:45:27+05:30",
+"source": "NSE live feed"
+},
+"https://nsearchives.nseindia.com/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_1257_WebXMLFile_20261203_153259972.xml": {
+"symbol": "BAJFINANCE",
+"title": "Alteration Of Capital and Fund Raising-XBRL",
+"subject": "Alteration Of Capital and Fund Raising-XBRL",
+"summary_src": "BAJAJ FINANCE LIMITED has informed the Exchange regarding Allotment of Securities",
+"url": "https://nsearchives.nseindia.com/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_1257_WebXMLFile_20261203_153259972.xml",
+"dt": "2026-12-03T15:33:00+05:30",
+"source": "NSE live feed"
+},
+"https://nsearchives.nseindia.com/corporate/BAJFINANCE_03122026152300_SE_Allotment_of_ESOPs.pdf": {
+"symbol": "BAJFINANCE",
+"title": "ESOP/ESOS/ESPS",
+"subject": "ESOP/ESOS/ESPS",
+"summary_src": "Bajaj Finance Limited has informed the Exchange regarding Allotment of 49,00,737 Shares under Employee Stock Option Scheme, 2009",
+"url": "https://nsearchives.nseindia.com/corporate/BAJFINANCE_03122026152300_SE_Allotment_of_ESOPs.pdf",
+"dt": "2026-12-03T15:23:43+05:30",
+"source": "NSE live feed"
+},
+"https://nsearchives.nseindia.com/corporate/BAJFINANCE_03122026131258_REG30Allotmentintimation_sd.pdf": {
+"symbol": "BAJFINANCE",
+"title": "Allotment of Securities",
+"subject": "Allotment of Securities",
+"summary_src": "Bajaj Finance Limited has informed the Exchange regarding allotment of 115600 Non Convertible Securities at its meeting held on December 03, 2026",
+"url": "https://nsearchives.nseindia.com/corporate/BAJFINANCE_03122026131258_REG30Allotmentintimation_sd.pdf",
+"dt": "2026-12-03T13:13:22+05:30",
+"source": "NSE live feed"
+},
+"https://nsearchives.nseindia.com/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_1257_WebXMLFile_20261203_130717018.xml": {
+"symbol": "BAJFINANCE",
+"title": "Alteration Of Capital and Fund Raising-XBRL",
+"subject": "Alteration Of Capital and Fund Raising-XBRL",
+"summary_src": "BAJAJ FINANCE LIMITED has informed the Exchange regarding Allotment of Securities",
+"url": "https://nsearchives.nseindia.com/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_1257_WebXMLFile_20261203_130717018.xml",
+"dt": "2026-12-03T13:07:17+05:30",
+"source": "NSE live feed"
 }
 }
