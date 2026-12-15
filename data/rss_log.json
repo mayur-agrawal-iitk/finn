@@ -115,5 +115,32 @@
 "url": "https://nsearchives.nseindia.com/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_1257_WebXMLFile_20261203_130717018.xml",
 "dt": "2026-12-03T13:07:17+05:30",
 "source": "NSE live feed"
+},
+"https://nsearchives.nseindia.in/corporate/xbrl/SAIIM_16550_WebXMLFile_20261215_150652803.xml": {
+"symbol": "CREDITACC",
+"title": "Analyst/Investor Meet Para A-XBRL",
+"subject": "Analyst/Investor Meet Para A-XBRL",
+"summary_src": "CreditAccess Grameen Limited has informed the Exchange about Schedule of Analysts or Institutional Investors Meet",
+"url": "https://nsearchives.nseindia.in/corporate/xbrl/SAIIM_16550_WebXMLFile_20261215_150652803.xml",
+"dt": "2026-12-15T15:06:54+05:30",
+"source": "NSE live feed"
+},
+"https://nsearchives.nseindia.in/corporate/CREDITACC_15122026145528_15122026_InvesterCall_Intimation.pdf": {
+"symbol": "CREDITACC",
+"title": "Analysts/Institutional Investor Meet/Con. Call Updates",
+"subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+"summary_src": "CREDITACCESS GRAMEEN LIMITED has informed the Exchange about Schedule of meet",
+"url": "https://nsearchives.nseindia.in/corporate/CREDITACC_15122026145528_15122026_InvesterCall_Intimation.pdf",
+"dt": "2026-12-15T14:55:55+05:30",
+"source": "NSE live feed"
+},
+"https://nsearchives.nseindia.in/corporate/xbrl/CIM_797_WebXMLFile_20261215_112808147.xml": {
+"symbol": "HDFCBANK",
+"title": "Change in Directors/KMP/SMP/Auditor/RTA",
+"subject": "Change in Directors/KMP/SMP/Auditor/RTA",
+"summary_src": "HDFC BANK LIMITED has informed the Exchange about Change in Directors/KMP/SMP/Auditor/RTA",
+"url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_797_WebXMLFile_20261215_112808147.xml",
+"dt": "2026-12-15T11:28:09+05:30",
+"source": "NSE live feed"
 }
 }
