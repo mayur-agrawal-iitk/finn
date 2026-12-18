@@ -232,5 +232,68 @@
 "url": "https://nsearchives.nseindia.in/corporate/kavinavora_17122026081958_17122026.pdf",
 "dt": "2026-12-17T08:20:44+05:30",
 "source": "NSE live feed"
+},
+"https://nsearchives.nseindia.in/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_16550_WebXMLFile_20261218_205232455.xml": {
+"symbol": "CREDITACC",
+"title": "Alteration Of Capital and Fund Raising-XBRL",
+"subject": "Alteration Of Capital and Fund Raising-XBRL",
+"summary_src": "CreditAccess Grameen Limited has informed the Exchange regarding Allotment of Securities",
+"url": "https://nsearchives.nseindia.in/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_16550_WebXMLFile_20261218_205232455.xml",
+"dt": "2026-12-18T20:52:33+05:30",
+"source": "NSE live feed"
+},
+"https://nsearchives.nseindia.in/corporate/CREDITACC_18122026204625_CAGL_SE_ESOPAllotment_18122026.pdf": {
+"symbol": "CREDITACC",
+"title": "ESOP/ESOS/ESPS",
+"subject": "ESOP/ESOS/ESPS",
+"summary_src": "CREDITACCESS GRAMEEN LIMITED has informed the Exchange regarding Allotment of 28190  Shares.",
+"url": "https://nsearchives.nseindia.in/corporate/CREDITACC_18122026204625_CAGL_SE_ESOPAllotment_18122026.pdf",
+"dt": "2026-12-18T20:46:40+05:30",
+"source": "NSE live feed"
+},
+"https://nsearchives.nseindia.in/corporate/xbrl/SAIIM_16550_WebXMLFile_20261218_163912416.xml": {
+"symbol": "CREDITACC",
+"title": "Analyst/Investor Meet Para A-XBRL",
+"subject": "Analyst/Investor Meet Para A-XBRL",
+"summary_src": "CreditAccess Grameen Limited has informed the Exchange about Schedule of Analysts or Institutional Investors Meet",
+"url": "https://nsearchives.nseindia.in/corporate/xbrl/SAIIM_16550_WebXMLFile_20261218_163912416.xml",
+"dt": "2026-12-18T16:39:14+05:30",
+"source": "NSE live feed"
+},
+"https://nsearchives.nseindia.in/corporate/CREDITACC_18122026163158_18122026_InvesterCall_Intimation.pdf": {
+"symbol": "CREDITACC",
+"title": "Analysts/Institutional Investor Meet/Con. Call Updates",
+"subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+"summary_src": "CREDITACCESS GRAMEEN LIMITED has informed the Exchange about Schedule of meet",
+"url": "https://nsearchives.nseindia.in/corporate/CREDITACC_18122026163158_18122026_InvesterCall_Intimation.pdf",
+"dt": "2026-12-18T16:32:45+05:30",
+"source": "NSE live feed"
+},
+"https://nsearchives.nseindia.in/corporate/APOLLOHOSP_10122026165725_NSE-LISTING.pdf": {
+"symbol": "APOLLOHOSP",
+"title": "Reply to Clarification- Financial results",
+"subject": "Reply to Clarification- Financial results",
+"summary_src": "The Exchange had sought clarification from Apollo Hospitals Enterprise Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was required to clarify the following:   The response of the Company is enclosed.",
+"url": "https://nsearchives.nseindia.in/corporate/APOLLOHOSP_10122026165725_NSE-LISTING.pdf",
+"dt": "2026-12-18T15:14:16+05:30",
+"source": "NSE live feed"
+},
+"https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_1254_WebXMLFile_20261218_134215420.xml": {
+"symbol": "BEL",
+"title": "Bagging/Receiving of orders/contracts  (Sub-para 4-Para B)",
+"subject": "Bagging/Receiving of orders/contracts  (Sub-para 4-Para B)",
+"summary_src": "BHARAT ELECTRONICS LIMITED has informed the Exchange about Bagging/Receiving of orders/contracts  (Sub-para 4-Para B)",
+"url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_1254_WebXMLFile_20261218_134215420.xml",
+"dt": "2026-12-18T13:42:16+05:30",
+"source": "NSE live feed"
+},
+"https://nsearchives.nseindia.in/corporate/TCS_CORPCS_18122026130150_PR_18Dec26_Signed.pdf": {
+"symbol": "TCS",
+"title": "Updates",
+"subject": "Updates",
+"summary_src": "Tata Consultancy Services Limited has informed the Exchange regarding 'Press Release - MHADA and TCS to shape Maharashtra s rental housing future with AI and digital technology'.",
+"url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_18122026130150_PR_18Dec26_Signed.pdf",
+"dt": "2026-12-18T13:02:01+05:30",
+"source": "NSE live feed"
 }
 }
